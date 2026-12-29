@@ -1,0 +1,11 @@
+{
+  "name": "nst-events-monorepo",
+  "private": true,
+  "packageManager": "pnpm@12.23.0",
+  "scripts": {
+    "dev": "pnpm --filter @nst/dashboard dev",
+    "build": "pnpm --filter @nst/dashboard build",
+    "typecheck": "pnpm --filter @nst/dashboard typecheck",
+    "start": "pnpm --filter @nst/dashboard start"
+  }
+}
